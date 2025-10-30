@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="acalderonT1.Views.vInicio"
+             Title="vInicio">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+
+            <Image Source="uisrael.png" 
+                   HeightRequest="80" 
+                   HorizontalOptions="Fill" />
+
+            <Label Text="Formulario de registro" 
+                   FontAttributes="Bold" 
+                   FontSize="18" 
+                   HorizontalOptions="Center" />
+            <Label Text="Complete la siguiente información para realizar su inscripción."
+                   HorizontalOptions="Center" 
+                   FontSize="14"/>
+
+            <Label Text="Identificación:" FontAttributes="Bold"/>
+            <HorizontalStackLayout>
+                <Picker x:Name="pkIdent" 
+                        WidthRequest="150">
+                    <Picker.Items>
+                            <x:String>CÉDULA</x:String>
+                            <x:String>PASAPORTE</x:String>
+                    </Picker.Items>
+                </Picker>
+                <Entry x:Name="txtNumero" 
+                       Placeholder="Número" 
+                       Keyboard="Numeric" 
+                       WidthRequest="150"/>
+            </HorizontalStackLayout>
+
+            <Label Text="Apellidos:" FontAttributes="Bold"/>
+            <HorizontalStackLayout>
+                <Entry x:Name="txtApellidoPaterno" Placeholder="Paterno" />
+                <Entry x:Name="txtApellidoMaterno" Placeholder="Materno" />
+            </HorizontalStackLayout>
+
+            <Label Text="Nombres completos:" FontAttributes="Bold"/>
+            <Entry x:Name="txtNombres" Placeholder="Nombres" />
+
+                <Label Text="Teléfono personal:" FontAttributes="Bold"/>
+            <Entry x:Name="txtTelefono" Placeholder="Teléfono" Keyboard="Numeric"/>
+
+            <Label Text="Correo personal:" FontAttributes="Bold"/>
+            <Entry x:Name="txtCorreo" Placeholder="Correo" Keyboard="Email"/>
+
+            <Label Text="Confirmar correo:" FontAttributes="Bold"/>
+            <Entry x:Name="txtConfCorreo" Placeholder="Confirmar correo" Keyboard="Email"/>
+
+            <Label Text="Carrera:" FontAttributes="Bold"/>
+            <Picker x:Name="pkCarrera">
+                <Picker.Items>
+                    <x:String>ADMINISTRACION DE EMPRESAS</x:String>
+                    <x:String>CLIENCIAS DE LA EDUCACION BASICA</x:String>
+                    <x:String>CLIENCIAS DE LA EDUCAION INICIAL</x:String>
+                    <x:String>CONTABILIDAD Y AUDITORIA</x:String>
+                    <x:String>DISEÑO DIGITAL</x:String>
+                    <x:String>ELECTRONICA Y AUTOMATIZACION</x:String>
+                    <x:String>INFORMATICA</x:String>
+                    <x:String>MEDICINA</x:String>
+                    <x:String>PSICOLOGIA</x:String>
+                    <x:String>SISTEMAS DE INFORMACION</x:String>
+                    <x:String>TELECOMUNICACIONES</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Modalidad:" FontAttributes="Bold"/>
+            <Picker x:Name="pkModalidad">
+                <Picker.Items>
+                        <x:String>Presencial</x:String>
+                        <x:String>Virtual</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Campus:" FontAttributes="Bold"/>
+            <Picker x:Name="pkCampus">
+                <Picker.Items>
+                    <x:String>Matriz</x:String>
+                    <x:String>Campus Norte</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Image Source="enlaces.png" 
+                   HeightRequest="80" 
+                   HorizontalOptions="Fill"/>
+
+            <Button Text="Enviar Inscripción" 
+                    Clicked="Button_Clicked" 
+                    BackgroundColor="#003366" 
+                    TextColor="White" 
+                    CornerRadius="10"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
